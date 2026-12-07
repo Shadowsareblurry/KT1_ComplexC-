@@ -1,0 +1,14 @@
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\bin\Debug\net8.0\KT1.exe
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\bin\Debug\net8.0\KT1.deps.json
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\bin\Debug\net8.0\KT1.runtimeconfig.json
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\bin\Debug\net8.0\KT1.dll
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\bin\Debug\net8.0\KT1.pdb
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.AssemblyInfoInputs.cache
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.AssemblyInfo.cs
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.csproj.CoreCompileInputs.cache
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.dll
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\refint\KT1.dll
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.pdb
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\KT1.genruntimeconfig.cache
+C:\Users\sd131\Downloads\KT1_Complex\KT1_Complex\obj\Debug\net8.0\ref\KT1.dll
